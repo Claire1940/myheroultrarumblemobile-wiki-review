@@ -1,0 +1,19 @@
+# 安装得到的依赖不进入源码交付。
+node_modules/
+# 开发编译缓存不进入源码交付。
+.next/
+# 本机运行日志不进入源码交付。
+*.log
+# 环境配置可能包含凭据，不进入版本控制。
+.env*
+# 本机开发日志与HTTP核验产物只留作运行证据，避免以后进入版本库。
+.codex/artifacts/
+# TypeScript 构建缓存不进入源码交付。
+tsconfig.tsbuildinfo
+# Cloudflare Workers 构建产物与本地缓存不进入源码交付。
+.open-next/
+.wrangler/
+# 一次性临时脚本不进入源码交付（新站以本仓库为模板，会一起带走）。
+tmp-*
+# 本机 Claude Code 会话配置不进入源码交付。
+.claude/

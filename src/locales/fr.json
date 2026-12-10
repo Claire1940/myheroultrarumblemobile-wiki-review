@@ -1,0 +1,1153 @@
+{
+  "shared": {
+    "skip": "Aller au contenu",
+    "ribbon": "MY HERO ULTRA RUMBLE Mobile · Wiki indépendant de fans",
+    "brand": "MY HERO ULTRA RUMBLE Mobile Wiki",
+    "mainNavigation": "Navigation principale",
+    "breadcrumb": "Fil d'Ariane",
+    "home": "Accueil",
+    "guides": "Guides",
+    "about": "À propos",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "play": "Jouer à MY HERO ULTRA RUMBLE Mobile",
+    "playUrl": "https://mhaur.bn-ent.net/mobile/en/",
+    "disclaimer": "Un guide de fans indépendant pour MY HERO ULTRA RUMBLE Mobile. MY HERO ULTRA RUMBLE, My Hero Academia, leurs logos et médias de jeu appartiennent à leurs propriétaires respectifs. Ce site n'est ni affilié à Bandai Namco Entertainment ni à Byking.",
+    "footerNote": "Guide indépendant de fans · Sources vérifiées le 1 décembre 2026",
+    "checked": "Mis à jour",
+    "version": "Guide basé sur les sources",
+    "quickAnswer": "Réponse rapide",
+    "sources": "Sources",
+    "sourcesNote": "Pages que nous avons vérifiées lors de la rédaction de ce guide.",
+    "keepBrowsing": "Continuer la navigation",
+    "nextGuides": "Guides suivants",
+    "allGuides": "Tous les guides MY HERO ULTRA RUMBLE Mobile →",
+    "allGuidesLabel": "Tous les guides",
+    "onThisPage": "Sur cette page",
+    "read": "Lire →",
+    "betaTitle": "Les détails du jeu peuvent changer après les mises à jour.",
+    "betaNotice": "Consultez les menus actuels du jeu et les annonces officielles. Les rapports de joueurs individuels ne constituent pas une règle universelle ni un résultat garanti.",
+    "imagePreview": "Image agrandie de MY HERO ULTRA RUMBLE Mobile",
+    "closeImage": "Fermer l'aperçu de l'image",
+    "articleImageAlt": "Illustration principale de MY HERO ULTRA RUMBLE Mobile",
+    "imageCredit": "Imagerie officielle de MY HERO ULTRA RUMBLE Mobile ; les systèmes en jeu peuvent changer après les mises à jour.",
+    "notFoundTitle": "Cette page n'est pas sur la carte",
+    "notFoundBody": "Trouvez un guide disponible pour MY HERO ULTRA RUMBLE Mobile dans l'index des guides.",
+    "notFoundLink": "Parcourir tous les guides",
+    "terms": "Conditions",
+    "copyright": "Copyright",
+    "imageSourceUrl": "https://mhaur.bn-ent.net/mobile/en/",
+    "imageSourceName": "Images du jeu : site officiel de MY HERO ULTRA RUMBLE Mobile",
+    "minRead": "min de lecture",
+    "searchLabel": "Rechercher",
+    "searchPlaceholder": "Rechercher des guides, sujets, astuces…",
+    "searchEmpty": "Aucun guide ne correspond à votre recherche.",
+    "searchClose": "Fermer la recherche"
+  },
+  "nav": {
+    "groups": [
+      {
+        "label": "Disponibilité",
+        "href": "/guides/category/availability/",
+        "allLabel": "Tous les guides de disponibilité",
+        "links": [
+          {
+            "label": "Date de sortie de MY HERO ULTRA RUMBLE Mobile : Disponibilité actuelle et statut",
+            "href": "/guides/my-hero-ultra-rumble-mobile-release-date/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile : Guide de disponibilité et des fonctionnalités",
+            "href": "/guides/my-hero-ultra-rumble-mobile-coming-to-mobile/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile préinscription : Guide officiel du statut et des récompenses",
+            "href": "/guides/my-hero-ultra-rumble-mobile-pre-register/"
+          },
+          {
+            "label": "Soft Launch de MY HERO ULTRA RUMBLE Mobile : Guide d'accès régional",
+            "href": "/guides/my-hero-ultra-rumble-mobile-soft-launch/"
+          }
+        ]
+      },
+      {
+        "label": "Téléchargement",
+        "href": "/guides/category/download/",
+        "allLabel": "Tous les guides de téléchargement",
+        "links": [
+          {
+            "label": "Téléchargement de MY HERO ULTRA RUMBLE Mobile : Configuration essentielle et aperçu du jeu",
+            "href": "/guides/my-hero-ultra-rumble-mobile-download/"
+          },
+          {
+            "label": "My Hero Ultra Rumble Mobile APK : Configuration requise et guide de téléchargement",
+            "href": "/guides/my-hero-ultra-rumble-mobile-apk/"
+          },
+          {
+            "label": "Téléchargement Android de MY HERO ULTRA RUMBLE Mobile : Exigences et Étapes",
+            "href": "/guides/my-hero-ultra-rumble-mobile-android-download/"
+          },
+          {
+            "label": "Téléchargement de MY HERO ULTRA RUMBLE Mobile sur iOS : Guide officiel de l'App Store et configurations requises",
+            "href": "/guides/my-hero-ultra-rumble-mobile-ios-download/"
+          }
+        ]
+      },
+      {
+        "label": "Plateformes",
+        "href": "/guides/category/platforms/",
+        "allLabel": "Tous les guides de plateformes",
+        "links": [
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile Android : Aperçu et fonctionnalités du jeu",
+            "href": "/guides/my-hero-ultra-rumble-mobile-android/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile iOS : Disponibilité et détails",
+            "href": "/guides/my-hero-ultra-rumble-mobile-ios/"
+          },
+          {
+            "label": "Émulateur pour MY HERO ULTRA RUMBLE Mobile : Guide de configuration PC et performances",
+            "href": "/guides/my-hero-ultra-rumble-mobile-emulator/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile vs PC : Comparatif des plateformes et guide de jeu",
+            "href": "/guides/my-hero-ultra-rumble-mobile-vs-pc/"
+          }
+        ]
+      },
+      {
+        "label": "Lancement",
+        "href": "/guides/category/launch/",
+        "allLabel": "Tous les guides de lancement",
+        "links": [
+          {
+            "label": "Guide du gameplay de MY HERO ULTRA RUMBLE Mobile : Le guide ultime du Battle Royale sur smartphone",
+            "href": "/guides/my-hero-ultra-rumble-mobile-gameplay/"
+          },
+          {
+            "label": "Bande-annonce teaser de MY HERO ULTRA RUMBLE Mobile : Détails du lancement du jeu",
+            "href": "/guides/my-hero-ultra-rumble-mobile-teaser-trailer/"
+          },
+          {
+            "label": "Bande-annonce officielle de MY HERO ULTRA RUMBLE Mobile : Ce qu'il faut savoir",
+            "href": "/guides/my-hero-ultra-rumble-mobile-official-trailer/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile deuxième bande-annonce : Aperçu de la sortie de la vidéo officielle",
+            "href": "/guides/my-hero-ultra-rumble-mobile-second-trailer/"
+          }
+        ]
+      },
+      {
+        "label": "Guide",
+        "href": "/guides/category/guide/",
+        "allLabel": "Tous les guides",
+        "links": [
+          {
+            "label": "Guide MY HERO ULTRA RUMBLE Mobile : Stratégies essentielles et bases",
+            "href": "/guides/my-hero-ultra-rumble-mobile-guide/"
+          },
+          {
+            "label": "Meilleur personnage de MY HERO ULTRA RUMBLE Mobile : Liste des niveaux et meilleurs choix",
+            "href": "/guides/my-hero-ultra-rumble-mobile-best-character/"
+          },
+          {
+            "label": "Liste des niveaux de MY HERO ULTRA RUMBLE Mobile : Meilleurs combattants classés",
+            "href": "/guides/my-hero-ultra-rumble-mobile-tier-list/"
+          },
+          {
+            "label": "Meilleure équipe dans MY HERO ULTRA RUMBLE Mobile : Tier List des personnages et guide d'équipe",
+            "href": "/guides/my-hero-ultra-rumble-mobile-best-team/"
+          }
+        ]
+      },
+      {
+        "label": "Support",
+        "href": "/guides/category/support/",
+        "allLabel": "Tous les guides de support",
+        "links": [
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile continue de planter : Guide de dépannage et solutions",
+            "href": "/guides/my-hero-ultra-rumble-mobile-keeps-crashing/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile ne charge pas : Correctifs et étapes de connexion",
+            "href": "/guides/my-hero-ultra-rumble-mobile-not-loading/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile ne fonctionne pas : Résolution des problèmes de connexion et d'erreurs de jeu",
+            "href": "/guides/my-hero-ultra-rumble-mobile-not-working/"
+          },
+          {
+            "label": "Guide des exigences de MY HERO ULTRA RUMBLE Mobile : Système et matériel",
+            "href": "/guides/my-hero-ultra-rumble-mobile-requirements/"
+          }
+        ]
+      },
+      {
+        "label": "Mises à jour",
+        "href": "/guides/category/updates/",
+        "allLabel": "Tous les guides de mises à jour",
+        "links": [
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile dernière mise à jour : Nouveautés et détails des correctifs",
+            "href": "/guides/my-hero-ultra-rumble-mobile-latest-update/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile Prochaine Mise à Jour : Fenêtre de Sortie et Feuille de Route de la Saison 20",
+            "href": "/guides/my-hero-ultra-rumble-mobile-next-update/"
+          },
+          {
+            "label": "Maintenance de MY HERO ULTRA RUMBLE Mobile : Statut des serveurs et calendrier",
+            "href": "/guides/my-hero-ultra-rumble-mobile-maintenance/"
+          },
+          {
+            "label": "Événements MY HERO ULTRA RUMBLE Mobile : Lancement de la Season 1 et calendriers en direct",
+            "href": "/guides/my-hero-ultra-rumble-mobile-events/"
+          }
+        ]
+      },
+      {
+        "label": "Communauté",
+        "href": "/guides/category/community/",
+        "allLabel": "Tous les guides de communauté",
+        "links": [
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile Discord : Hub de communauté officiel et liens",
+            "href": "/guides/my-hero-ultra-rumble-mobile-discord/"
+          },
+          {
+            "label": "Actualités MY HERO ULTRA RUMBLE Mobile : Détails du lancement et fonctionnalités de la Saison 1",
+            "href": "/guides/my-hero-ultra-rumble-mobile-news/"
+          },
+          {
+            "label": "Guide YouTube de MY HERO ULTRA RUMBLE Mobile : Contenu vidéo et communauté",
+            "href": "/guides/my-hero-ultra-rumble-mobile-youtube/"
+          },
+          {
+            "label": "MY HERO ULTRA RUMBLE Mobile Reddit : Discussions communautaires et faits officiels",
+            "href": "/guides/my-hero-ultra-rumble-mobile-reddit/"
+          }
+        ]
+      }
+    ]
+  },
+  "home": {
+    "metaTitle": "Wiki MY HERO ULTRA RUMBLE Mobile - Personnages et Alters",
+    "metaDescription": "Découvrez MY HERO ULTRA RUMBLE Mobile : guides de personnages, compétences d'Alter, stratégies d'équipe, astuces de gameplay, actualités et mises à jour pour le battle royale anime à 24 joueurs.",
+    "eyebrow": "Battle royale anime à 24 joueurs",
+    "titleFirst": "MY HERO ULTRA RUMBLE Mobile",
+    "titleSecond": "Wiki",
+    "lead": "Entrez dans l'univers de My Hero Academia ! Formez votre équipe, maîtrisez de puissants Alters, choisissez vos héros et vils favoris, et combattez dans un battle royale intense à 24 joueurs.",
+    "start": "Lire le guide du débutant",
+    "startHref": "/guides/my-hero-ultra-rumble-mobile-release-date/",
+    "heroImage": "/images/hero.webp",
+    "heroAlt": "Visuel clé de MY HERO ULTRA RUMBLE Mobile",
+    "facts": [
+      {
+        "label": "Joueurs par match",
+        "value": "24",
+        "count": ""
+      },
+      {
+        "label": "Équipes par match",
+        "value": "8",
+        "count": ""
+      },
+      {
+        "label": "Joueurs par équipe",
+        "value": "3",
+        "count": ""
+      },
+      {
+        "label": "Lancement mobile",
+        "value": "30 nov. 2026",
+        "count": ""
+      }
+    ],
+    "groups": [
+      {
+        "id": "availability",
+        "overline": "Infos de sortie",
+        "heading": "Disponibilité"
+      },
+      {
+        "id": "download",
+        "overline": "Pour commencer",
+        "heading": "Télécharger"
+      },
+      {
+        "id": "platforms",
+        "overline": "Appareils et PC",
+        "heading": "Plateformes"
+      },
+      {
+        "id": "launch",
+        "overline": "Bandes-annonces et Gameplay",
+        "heading": "Lancement"
+      },
+      {
+        "id": "guide",
+        "overline": "Commencer ici",
+        "heading": "Guide"
+      },
+      {
+        "id": "support",
+        "overline": "Résoudre les problèmes",
+        "heading": "Support"
+      },
+      {
+        "id": "updates",
+        "overline": "Notes de mise à jour",
+        "heading": "Mises à jour"
+      },
+      {
+        "id": "community",
+        "overline": "Rejoindre les joueurs",
+        "heading": "Communauté"
+      }
+    ],
+    "journey": {
+      "eyebrow": "Commencer ici",
+      "title": "Votre périple sur MY HERO ULTRA RUMBLE Mobile",
+      "cards": [
+        {
+          "number": "1",
+          "title": "Guide du débutant",
+          "description": "Découvrez le fonctionnement du battle royale en équipe à 24 joueurs sur mobile : commandes, configuration d'équipe, zone de sécurité et astuces pour survivre à vos premiers matchs.",
+          "href": "/guides/my-hero-ultra-rumble-mobile-guide/"
+        },
+        {
+          "number": "2",
+          "title": "Tier List des personnages",
+          "description": "Quels héros et vils de My Hero Academia sont les plus forts dans MY HERO ULTRA RUMBLE Mobile, classés selon les dégâts de leur Alter, leur mobilité et leur utilité en équipe.",
+          "href": "/guides/my-hero-ultra-rumble-mobile-tier-list/"
+        },
+        {
+          "number": "3",
+          "title": "Meilleure composition d'équipe",
+          "description": "Comment composer un escadron de trois joueurs équilibré avec la bonne combinaison d'attaquants, de tanks et d'Alters de soutien.",
+          "href": "/guides/my-hero-ultra-rumble-mobile-best-team/"
+        },
+        {
+          "number": "4",
+          "title": "Télécharger et jouer",
+          "description": "Où télécharger MY HERO ULTRA RUMBLE Mobile sur iOS et Android, les configurations requises et comment résoudre les problèmes de lancement courants.",
+          "href": "/guides/my-hero-ultra-rumble-mobile-download/"
+        }
+      ]
+    },
+    "aboutGame": {
+      "title": "Qu'est-ce que MY HERO ULTRA RUMBLE Mobile ?",
+      "paragraphs": [
+        "MY HERO ULTRA RUMBLE Mobile est la version mobile officielle de MY HERO ULTRA RUMBLE, le jeu de bataille royale d'anime basé sur My Hero Academia de K. Horikoshi. Développé par Byking et publié par Bandai Namco Entertainment, il est sorti sur iOS et Android le 30 novembre 2026.",
+        "Les joueurs choisissent leurs héros et vilains préférés, forment des équipes de trois et se battent sur un vaste champ de bataille dans un format d'élimination à 24 joueurs et 8 équipes où les Alters décident de l'issue. Chaque nouvelle saison ajoute de nouveaux personnages et costumes."
+      ],
+      "stats": [
+        {
+          "label": "Développeur",
+          "value": "Byking"
+        },
+        {
+          "label": "Éditeur",
+          "value": "Bandai Namco Entertainment"
+        },
+        {
+          "label": "Plate-forme",
+          "value": "iOS et Android"
+        },
+        {
+          "label": "Joueurs par match",
+          "value": "24"
+        },
+        {
+          "label": "Équipes par match",
+          "value": "8"
+        },
+        {
+          "label": "Lancement mobile",
+          "value": "30 nov. 2026"
+        }
+      ],
+      "cta": "Explorer tous les guides"
+    },
+    "explore": {
+      "eyebrow": "Explorer",
+      "title": "Guides de MY HERO ULTRA RUMBLE Mobile par thème",
+      "description": "Personnages, Alters, équipes, événements et soutien pour MY HERO ULTRA RUMBLE Mobile en un seul endroit.",
+      "modules": [
+        {
+          "order": 1,
+          "name": "Liste des niveaux de MY HERO ULTRA RUMBLE Mobile",
+          "href": "/guides/my-hero-ultra-rumble-mobile-tier-list/",
+          "description": "Classements de la force des personnages sur mobile par dégâts d'Alter, mobilité, survie et valeur pour l'équipe.",
+          "displayType": "tier-grid",
+          "highlights": [
+            {
+              "label": "S",
+              "detail": "Mobilité de premier ordre et choix de rafales qui décident des combats et permettent des réanimations rapides"
+            },
+            {
+              "label": "A",
+              "detail": "Contrôle de zone et Alters utilitaires qui s'adaptent à la plupart des compositions d'équipe"
+            },
+            {
+              "label": "B",
+              "detail": "Tanks de première ligne et brawlers qui ont besoin d'une équipe solide autour d'eux"
+            },
+            {
+              "label": "C",
+              "detail": "Spécialistes de niche et combattants à haute difficulté pour joueurs expérimentés"
+            }
+          ]
+        },
+        {
+          "order": 2,
+          "name": "MY HERO ULTRA RUMBLE Mobile Guide du débutant",
+          "href": "/guides/my-hero-ultra-rumble-mobile-guide/",
+          "description": "Fondamentaux de la première partie : contrôles, rôles d'équipe, boucle du battle royale et ce qu'il faut apprendre lors de votre première heure.",
+          "displayType": "step-by-step",
+          "highlights": [
+            {
+              "label": "1",
+              "detail": "Choisissez un héros dont l'Alter correspond à votre style de jeu et apprenez ses boutons de compétences"
+            },
+            {
+              "label": "2",
+              "detail": "Dégâts d'explosion élevés qui récompensent le jeu agressif à courte portée"
+            },
+            {
+              "label": "3",
+              "detail": "Atterrissez tôt, pillez le champ de bataille et apprenez la disposition de la carte"
+            },
+            {
+              "label": "4",
+              "detail": "Restez à l'intérieur de la zone sûre et pivotez avec votre équipe"
+            },
+            {
+              "label": "5",
+              "detail": "Utilisez les Alters pour achever les ennemis affaiblis et évitez les combats de tiers au début"
+            },
+            {
+              "label": "6",
+              "detail": "Analysez chaque match pour améliorer votre positionnement et le timing de vos capacités"
+            }
+          ]
+        },
+        {
+          "order": 3,
+          "name": "MY HERO ULTRA RUMBLE Mobile Meilleurs personnages",
+          "href": "/guides/my-hero-ultra-rumble-mobile-best-character/",
+          "description": "Quels héros et vilains de My Hero Academia sont les plus forts sur mobile, et comment en choisir un pour votre style.",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "All Might",
+              "detail": "Attaques smash emblématiques et puissance brute pour les joueurs qui veulent un bagarreur dominant"
+            },
+            {
+              "label": "Katsuki Bakugo",
+              "detail": "Explosive high-burst damage that rewards aggressive, close-range play"
+            },
+            {
+              "label": "Izuku Midoriya",
+              "detail": "Options de portée et de mobilité pour contrôler les combats à distance"
+            },
+            {
+              "label": "Mirio Togata",
+              "detail": "Forte présence en combat d'équipe avec une solide capacité de survie pour les nouveaux joueurs"
+            }
+          ]
+        },
+        {
+          "order": 4,
+          "name": "MY HERO ULTRA RUMBLE Mobile Meilleure équipe",
+          "href": "/guides/my-hero-ultra-rumble-mobile-best-team/",
+          "description": "Configurations d'escouade équilibrées de trois joueurs avec une couverture de dégâts, de tank et de soutien.",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "Équilibrée",
+              "detail": "Un donneur de dégâts, un tank et un soutien pour des combats stables"
+            },
+            {
+              "label": "Agressive",
+              "detail": "Trois donneurs de dégâts à haute mobilité pour des éliminations rapides"
+            },
+            {
+              "label": "Contrôle",
+              "detail": "Alters de déni de zone et de contrôle de foule pour verrouiller les objectifs"
+            },
+            {
+              "label": "Débutant",
+              "detail": "Personnages faciles à apprendre qui pardonnent les erreurs de positionnement"
+            }
+          ]
+        },
+        {
+          "order": 5,
+          "name": "MY HERO ULTRA RUMBLE Mobile Télécharger",
+          "href": "/guides/my-hero-ultra-rumble-mobile-download/",
+          "description": "Étapes de téléchargement officielles pour Android et iOS, ainsi que les configurations requises pour les appareils et des conseils d'installation sécurisée.",
+          "displayType": "step-by-step",
+          "highlights": [
+            {
+              "label": "1",
+              "detail": "Ouvrez l'App Store sur iOS ou Google Play sur Android"
+            },
+            {
+              "label": "2",
+              "detail": "Recherchez MY HERO ULTRA RUMBLE Mobile par Bandai Namco"
+            },
+            {
+              "label": "3",
+              "detail": "Vérifiez la configuration système requise avant l'installation"
+            },
+            {
+              "label": "4",
+              "detail": "Téléchargez et attendez la fin du chargement des ressources"
+            },
+            {
+              "label": "5",
+              "detail": "Créez votre compte et terminez le match du tutoriel"
+            }
+          ]
+        },
+        {
+          "order": 6,
+          "name": "Gameplay de MY HERO ULTRA RUMBLE Mobile",
+          "href": "/guides/my-hero-ultra-rumble-mobile-gameplay/",
+          "description": "Mécaniques du battle royale : la zone de sécurité, le pillage, les rotations et le timing des combats.",
+          "displayType": "step-by-step",
+          "highlights": [
+            {
+              "label": "1",
+              "detail": "Lisez la carte de largage et choisissez un point d'atterrissage proche du loot et d'un abri"
+            },
+            {
+              "label": "2",
+              "detail": "Privilégiez les armes et les améliorations d'Alter aux cosmétiques au début"
+            },
+            {
+              "label": "3",
+              "detail": "Surveillez le minuteur de la zone et positionnez-vous à l'avance avant qu'elle ne se ferme"
+            },
+            {
+              "label": "4",
+              "detail": "Combattez en tant qu'unité de trois joueurs au lieu de vous disperser seul"
+            },
+            {
+              "label": "5",
+              "detail": "Gardez vos compétences ultimes pour les combats du cercle final"
+            }
+          ]
+        },
+        {
+          "order": 7,
+          "name": "Codes MY HERO ULTRA RUMBLE Mobile",
+          "href": null,
+          "description": "Codes d'échange officiels, récompenses et endroits où Bandai Namco annonce des codes gratuits et des récompenses d'événements.",
+          "displayType": "code-cards",
+          "highlights": [
+            {
+              "label": "Aucun code confirmé pour l'instant",
+              "detail": "La version mobile vient de sortir ; cette page suit les annonces officielles pour les premiers codes d'échange",
+              "badge": "À surveiller"
+            },
+            {
+              "label": "Compte X officiel",
+              "detail": "@MyHeroUR_mb publie des codes, des événements et des actualités sur les correctifs",
+              "badge": "Source"
+            },
+            {
+              "label": "Événements en jeu",
+              "detail": "Récompenses de saison et bonus de connexion annoncés sur le site officiel",
+              "badge": "Récompenses"
+            },
+            {
+              "label": "Comment échanger",
+              "detail": "Les codes sont saisis depuis le menu du jeu une fois l'option d'échange disponible",
+              "badge": "Guide"
+            }
+          ]
+        },
+        {
+          "order": 8,
+          "name": "Plateformes MY HERO ULTRA RUMBLE Mobile",
+          "href": "/guides/my-hero-ultra-rumble-mobile-android/",
+          "description": "Android, iOS, jeu sur émulateur PC et comparaison entre la version mobile et la version console.",
+          "displayType": "card-list",
+          "highlights": [
+            {
+              "label": "iOS",
+              "detail": "Disponible sur l'App Store depuis le 30 novembre 2026"
+            },
+            {
+              "label": "Android",
+              "detail": "Sur Google Play sous le nom com.bandainamcoent.heroacaur_us"
+            },
+            {
+              "label": "Émulateur PC",
+              "detail": "Lancez le client mobile sur PC avec MuMuPlayer ou des outils similaires"
+            },
+            {
+              "label": "Pas de cross-play",
+              "detail": "La version mobile ne partage pas sa progression ni ses parties avec les versions PC ou console"
+            }
+          ]
+        }
+      ]
+    },
+    "faq": {
+      "title": "Foire Aux Questions",
+      "description": "Réponses rapides aux questions les plus fréquentes sur MY HERO ULTRA RUMBLE Mobile.",
+      "items": [
+        {
+          "question": "Qu'est-ce que MY HERO ULTRA RUMBLE Mobile ?",
+          "answer": "MY HERO ULTRA RUMBLE Mobile est le jeu de battle royale mobile officiel basé sur My Hero Academia, développé par Byking et édité par Bandai Namco Entertainment. Il est sorti sur iOS et Android le 30 novembre 2026."
+        },
+        {
+          "question": "Est-ce que MY HERO ULTRA RUMBLE Mobile est gratuit ?",
+          "answer": "MY HERO ULTRA RUMBLE Mobile est gratuit au téléchargement sur iOS et Android avec des achats intégrés, y compris l'abonnement Ultra Hero Pass et des objets aléatoires."
+        },
+        {
+          "question": "Sur quelles plateformes MY HERO ULTRA RUMBLE Mobile est-il disponible ?",
+          "answer": "MY HERO ULTRA RUMBLE Mobile est disponible uniquement sur iOS et Android. Il ne prend pas en charge le jeu multiplateforme ni le transfert de progression de compte avec les versions PC ou console."
+        },
+        {
+          "question": "Combien de joueurs participent à une partie de MY HERO ULTRA RUMBLE Mobile ?",
+          "answer": "Chaque partie de MY HERO ULTRA RUMBLE Mobile réunit 24 joueurs répartis en 8 équipes de 3. La dernière équipe en vie l'emporte."
+        },
+        {
+          "question": "Existe-t-il des codes actifs pour MY HERO ULTRA RUMBLE Mobile ?",
+          "answer": "Aucun code d'échange officiel n'a encore été confirmé pour MY HERO ULTRA RUMBLE Mobile, le lancement mobile étant récent. Suivez le compte X officiel @MyHeroUR_mb pour les premières annonces de codes."
+        },
+        {
+          "question": "Qui développe MY HERO ULTRA RUMBLE Mobile ?",
+          "answer": "MY HERO ULTRA RUMBLE Mobile est développé par Byking et édité par Bandai Namco Entertainment, d'après le manga My Hero Academia de K. Horikoshi."
+        },
+        {
+          "question": "Que doivent faire les débutants en premier dans MY HERO ULTRA RUMBLE Mobile ?",
+          "answer": "Les nouveaux joueurs doivent choisir un héros doté d'un Alter facile à prendre en main, jouer en équipe de trois, apprendre la carte et le timing de la zone de sécurité, puis consulter le guide du débutant pour des conseils plus approfondis."
+        }
+      ]
+    },
+    "intro": "MY HERO ULTRA RUMBLE Mobile apporte le battle royale de My Hero Academia sur votre téléphone. Ce wiki couvre les tier lists des personnages, les compositions d'équipe, les guides d'Alters, les événements, les codes et le dépannage pour vous aider à gagner plus de parties sur iOS et Android.",
+    "proseImage": "/images/hero.webp",
+    "proseImageAlt": "Illustration principale de MY HERO ULTRA RUMBLE Mobile montrant des héros et des vilains au combat",
+    "sections": [
+      {
+        "id": "pick-your-focus",
+        "title": "Choisissez votre objectif",
+        "body": "Il y a beaucoup de choses à apprendre à la fois dans MY HERO ULTRA RUMBLE Mobile. Commencez par le sujet qui correspond à votre objectif.",
+        "items": [
+          "Nouveau sur le jeu ? Lisez d'abord le guide du débutant.",
+          "Vous voulez progresser plus vite ? Consultez la tier list des personnages et les meilleures compositions d'équipe.",
+          "Vous cherchez des récompenses gratuites ? Suivez les pages des codes et des événements pour les annonces officielles.",
+          "Vous rencontrez des problèmes de lancement ou de performance ? Consultez le guide de téléchargement et d'assistance."
+        ],
+        "ordered": false,
+        "questions": []
+      }
+    ],
+    "readBeginner": "Lire le guide du débutant",
+    "readIndex": "Parcourir tous les guides",
+    "topics": [
+      {
+        "tag": "Disponibilité",
+        "title": "Date de sortie de MY HERO ULTRA RUMBLE Mobile : Disponibilité actuelle et statut",
+        "description": "Découvrez l'état actuel de la sortie, la disponibilité des préinscriptions et les détails de gameplay de MY HERO ULTRA RUMBLE Mobile.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-release-date/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-release-date",
+        "group": "availability"
+      },
+      {
+        "tag": "Disponibilité",
+        "title": "MY HERO ULTRA RUMBLE Mobile : Guide de disponibilité et des fonctionnalités",
+        "description": "Découvrez la disponibilité, les fonctionnalités et les mécaniques de jeu de MY HERO ULTRA RUMBLE Mobile, le jeu de bataille royale adapté sur smartphone.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-coming-to-mobile/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-coming-to-mobile",
+        "group": "availability"
+      },
+      {
+        "tag": "Disponibilité",
+        "title": "MY HERO ULTRA RUMBLE Mobile préinscription : Guide officiel du statut et des récompenses",
+        "description": "Découvrez comment vous préinscrire à MY HERO ULTRA RUMBLE Mobile, débloquer les récompenses de palier et consulter les informations officielles du jeu.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-pre-register/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-pre-register",
+        "group": "availability"
+      },
+      {
+        "tag": "Disponibilité",
+        "title": "Soft Launch de MY HERO ULTRA RUMBLE Mobile : Guide d'accès régional",
+        "description": "Découvrez comment accéder au soft launch de MY HERO ULTRA RUMBLE Mobile depuis n'importe quelle région, avec les configurations requises et les étapes d'installation.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-soft-launch/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-soft-launch",
+        "group": "availability"
+      },
+      {
+        "tag": "Téléchargement",
+        "title": "Téléchargement de MY HERO ULTRA RUMBLE Mobile : Configuration essentielle et aperçu du jeu",
+        "description": "Téléchargez MY HERO ULTRA RUMBLE Mobile sur Android. Découvrez le guide de configuration, la compatibilité, les commandes et les détails du Battle Royale.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-download/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-download",
+        "group": "download"
+      },
+      {
+        "tag": "Téléchargement",
+        "title": "My Hero Ultra Rumble Mobile APK : Configuration requise et guide de téléchargement",
+        "description": "Découvrez comment télécharger et installer My Hero Ultra Rumble Mobile sur Android. Consultez la configuration requise, les modes de jeu et les guides.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-apk/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-apk",
+        "group": "download"
+      },
+      {
+        "tag": "Téléchargement",
+        "title": "Téléchargement Android de MY HERO ULTRA RUMBLE Mobile : Exigences et Étapes",
+        "description": "Téléchargez MY HERO ULTRA RUMBLE Mobile sur Android. Découvrez les exigences du système, les étapes d'installation et les fonctionnalités du jeu.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-android-download/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-android-download",
+        "group": "download"
+      },
+      {
+        "tag": "Téléchargement",
+        "title": "Téléchargement de MY HERO ULTRA RUMBLE Mobile sur iOS : Guide officiel de l'App Store et configurations requises",
+        "description": "Découvrez comment télécharger MY HERO ULTRA RUMBLE Mobile sur iOS, les configurations requises pour iPhone et iPad, ainsi que les détails du Ultra Hero Pass.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-ios-download/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-ios-download",
+        "group": "download"
+      },
+      {
+        "tag": "Plateformes",
+        "title": "MY HERO ULTRA RUMBLE Mobile Android : Aperçu et fonctionnalités du jeu",
+        "description": "Découvrez MY HERO ULTRA RUMBLE Mobile Android, un jeu battle royale d'action à 24 joueurs développé par Bandai Namco Entertainment Inc.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-android/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-android",
+        "group": "platforms"
+      },
+      {
+        "tag": "Plateformes",
+        "title": "MY HERO ULTRA RUMBLE Mobile iOS : Disponibilité et détails",
+        "description": "Découvrez tout ce qu'il faut savoir sur MY HERO ULTRA RUMBLE Mobile sur iOS, incluant la configuration requise, le gameplay en équipe et les abonnements.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-ios/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-ios",
+        "group": "platforms"
+      },
+      {
+        "tag": "Plateformes",
+        "title": "Émulateur pour MY HERO ULTRA RUMBLE Mobile : Guide de configuration PC et performances",
+        "description": "Découvrez comment installer et optimiser MY HERO ULTRA RUMBLE Mobile sur PC à l'aide d'un émulateur Android. Configurez vos touches et améliorez vos performances.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-emulator/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-emulator",
+        "group": "platforms"
+      },
+      {
+        "tag": "Plateformes",
+        "title": "MY HERO ULTRA RUMBLE Mobile vs PC : Comparatif des plateformes et guide de jeu",
+        "description": "Découvrez comment jouer à MY HERO ULTRA RUMBLE Mobile sur PC et Mac via l'émulateur MuMuPlayer, et comparez les performances et les commandes entre mobile et ordinateur.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-vs-pc/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-vs-pc",
+        "group": "platforms"
+      },
+      {
+        "tag": "Lancement",
+        "title": "Guide du gameplay de MY HERO ULTRA RUMBLE Mobile : Le guide ultime du Battle Royale sur smartphone",
+        "description": "Découvrez MY HERO ULTRA RUMBLE Mobile, le jeu de tir de héros trépidant à 24 joueurs sur Android et iOS. Maîtrisez les Alter, les commandes tactiles et les stratégies d'équipe.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-gameplay/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-gameplay",
+        "group": "launch"
+      },
+      {
+        "tag": "Lancement",
+        "title": "Bande-annonce teaser de MY HERO ULTRA RUMBLE Mobile : Détails du lancement du jeu",
+        "description": "Découvrez les détails de la version mobile de MY HERO ULTRA RUMBLE Mobile, incluant les fonctionnalités du gameplay Battle Royale à 24 joueurs, les exigences de lancement et la gestion du Ultra Hero Pass.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-teaser-trailer/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-teaser-trailer",
+        "group": "launch"
+      },
+      {
+        "tag": "Lancement",
+        "title": "Bande-annonce officielle de MY HERO ULTRA RUMBLE Mobile : Ce qu'il faut savoir",
+        "description": "Découvrez tout ce qu'il faut savoir sur MY HERO ULTRA RUMBLE Mobile, y compris le gameplay, les commandes tactiles, la liste des personnages et le système de passe.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-official-trailer/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-official-trailer",
+        "group": "launch"
+      },
+      {
+        "tag": "Lancement",
+        "title": "MY HERO ULTRA RUMBLE Mobile deuxième bande-annonce : Aperçu de la sortie de la vidéo officielle",
+        "description": "Découvrez les dernières actualités sur la deuxième bande-annonce de MY HERO ULTRA RUMBLE Mobile, ses modes de jeu, ses fonctionnalités tactiles et sa phase de préinscription.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-second-trailer/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-second-trailer",
+        "group": "launch"
+      },
+      {
+        "tag": "Guide",
+        "title": "Guide MY HERO ULTRA RUMBLE Mobile : Stratégies essentielles et bases",
+        "description": "Découvrez les stratégies essentielles, les rôles des personnages et des conseils de combat pour dominer dans MY HERO ULTRA RUMBLE Mobile.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-guide/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-guide",
+        "group": "guide"
+      },
+      {
+        "tag": "Guide",
+        "title": "Meilleur personnage de MY HERO ULTRA RUMBLE Mobile : Liste des niveaux et meilleurs choix",
+        "description": "Découvrez les meilleurs personnages de MY HERO ULTRA RUMBLE Mobile avec notre liste complète des niveaux, les statistiques de santé et des conseils pour les commandes tactiles.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-best-character/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-best-character",
+        "group": "guide"
+      },
+      {
+        "tag": "Guide",
+        "title": "Liste des niveaux de MY HERO ULTRA RUMBLE Mobile : Meilleurs combattants classés",
+        "description": "Découvrez le classement de MY HERO ULTRA RUMBLE Mobile pour trouver les meilleurs personnages selon leur mobilité, leurs dégâts et leur synergie d'équipe.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-tier-list/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-tier-list",
+        "group": "guide"
+      },
+      {
+        "tag": "Guide",
+        "title": "Meilleure équipe dans MY HERO ULTRA RUMBLE Mobile : Tier List des personnages et guide d'équipe",
+        "description": "Découvrez les meilleures compositions d'équipe pour MY HERO ULTRA RUMBLE Mobile, la Tier List des rôles et comment optimiser vos Quirks pour dominer le Battle Royale.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-best-team/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-best-team",
+        "group": "guide"
+      },
+      {
+        "tag": "Support",
+        "title": "MY HERO ULTRA RUMBLE Mobile continue de planter : Guide de dépannage et solutions",
+        "description": "Découvrez comment réparer les crashs et les gels de MY HERO ULTRA RUMBLE Mobile lors du matchmaking ou du chargement des matchs avec ce guide de dépannage complet.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-keeps-crashing/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-keeps-crashing",
+        "group": "support"
+      },
+      {
+        "tag": "Support",
+        "title": "MY HERO ULTRA RUMBLE Mobile ne charge pas : Correctifs et étapes de connexion",
+        "description": "Apprenez à résoudre les problèmes de chargement, les blocages sur l'écran titre et les erreurs de connexion pour MY HERO ULTRA RUMBLE Mobile.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-not-loading/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-not-loading",
+        "group": "support"
+      },
+      {
+        "tag": "Support",
+        "title": "MY HERO ULTRA RUMBLE Mobile ne fonctionne pas : Résolution des problèmes de connexion et d'erreurs de jeu",
+        "description": "Découvrez comment résoudre les plantages au démarrage, les erreurs de connexion et les problèmes de mise à jour sur MY HERO ULTRA RUMBLE Mobile grâce à notre guide complet.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-not-working/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-not-working",
+        "group": "support"
+      },
+      {
+        "tag": "Support",
+        "title": "Guide des exigences de MY HERO ULTRA RUMBLE Mobile : Système et matériel",
+        "description": "Découvrez les exigences minimales du système, les étapes d'installation et les guides de compatibilité pour MY HERO ULTRA RUMBLE Mobile sur les appareils Android.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-requirements/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-requirements",
+        "group": "support"
+      },
+      {
+        "tag": "Mises à jour",
+        "title": "MY HERO ULTRA RUMBLE Mobile dernière mise à jour : Nouveautés et détails des correctifs",
+        "description": "Découvrez la dernière mise à jour de MY HERO ULTRA RUMBLE Mobile, incluant de nouveaux personnages, des modes de jeu et des optimisations.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-latest-update/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-latest-update",
+        "group": "updates"
+      },
+      {
+        "tag": "Mises à jour",
+        "title": "MY HERO ULTRA RUMBLE Mobile Prochaine Mise à Jour : Fenêtre de Sortie et Feuille de Route de la Saison 20",
+        "description": "Découvrez les dernières actualités sur MY HERO ULTRA RUMBLE Mobile, y compris la date de sortie, les détails de la Saison 20, le nouveau personnage Kyoka Jiro et les styles de combat à venir.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-next-update/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-next-update",
+        "group": "updates"
+      },
+      {
+        "tag": "Mises à jour",
+        "title": "Maintenance de MY HERO ULTRA RUMBLE Mobile : Statut des serveurs et calendrier",
+        "description": "Restez informé des périodes de maintenance, des mises à jour de version et du calendrier officiel des serveurs pour MY HERO ULTRA RUMBLE Mobile.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-maintenance/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-maintenance",
+        "group": "updates"
+      },
+      {
+        "tag": "Mises à jour",
+        "title": "Événements MY HERO ULTRA RUMBLE Mobile : Lancement de la Season 1 et calendriers en direct",
+        "description": "Découvrez tous les détails sur le lancement de MY HERO ULTRA RUMBLE Mobile, les événements de la Plus Ultra Season 1, les récompenses de mission et le calendrier complet.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-events/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-events",
+        "group": "updates"
+      },
+      {
+        "tag": "Communauté",
+        "title": "MY HERO ULTRA RUMBLE Mobile Discord : Hub de communauté officiel et liens",
+        "description": "Rejoignez le Discord officiel de MY HERO ULTRA RUMBLE Mobile pour trouver des coéquipiers, suivre les mises à jour saisonnières et discuter des stratégies.",
+        "image": "/images/hero.webp",
+        "alt": "Illustration de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-discord/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-discord",
+        "group": "community"
+      },
+      {
+        "tag": "Communauté",
+        "title": "Actualités MY HERO ULTRA RUMBLE Mobile : Détails du lancement et fonctionnalités de la Saison 1",
+        "description": "Découvrez les détails du lancement de MY HERO ULTRA RUMBLE Mobile sur iOS et Android, l'arrivée de Kyoka Jiro, le système de tutoriel et plus encore.",
+        "image": "/images/hero.webp",
+        "alt": "Artwork de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-news/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-news",
+        "group": "community"
+      },
+      {
+        "tag": "Communauté",
+        "title": "Guide YouTube de MY HERO ULTRA RUMBLE Mobile : Contenu vidéo et communauté",
+        "description": "Découvrez les meilleures vidéos YouTube de MY HERO ULTRA RUMBLE Mobile, des bandes-annonces officielles aux guides de stratégie pour les matchs à 24 joueurs.",
+        "image": "/images/hero.webp",
+        "alt": "Artwork de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-youtube/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-youtube",
+        "group": "community"
+      },
+      {
+        "tag": "Communauté",
+        "title": "MY HERO ULTRA RUMBLE Mobile Reddit : Discussions communautaires et faits officiels",
+        "description": "Découvrez les discussions communautaires, les tendances sur Reddit et les faits officiels concernant MY HERO ULTRA RUMBLE Mobile.",
+        "image": "/images/hero.webp",
+        "alt": "Artwork de MY HERO ULTRA RUMBLE Mobile",
+        "href": "/guides/my-hero-ultra-rumble-mobile-reddit/",
+        "article": true,
+        "id": "my-hero-ultra-rumble-mobile-reddit",
+        "group": "community"
+      }
+    ],
+    "articleNote": "",
+    "video": {
+      "eyebrow": "Bande-annonce teaser officielle",
+      "heading": "Regardez la bande-annonce teaser de MY HERO ULTRA RUMBLE Mobile",
+      "scope": "Cette bande-annonce teaser officielle présente un aperçu de MY HERO ULTRA RUMBLE Mobile. Il s'agit d'images promotionnelles qui ne documentent pas l'intégralité des mécaniques.",
+      "playerTitle": "Bande-annonce teaser officielle de MY HERO ULTRA RUMBLE Mobile",
+      "notice": "The trailer plays muted. Turn on sound in the player. The player is provided by YouTube, which processes information under its own privacy policy.",
+      "sourceLabel": "Source : bande-annonce teaser officielle — à regarder sur YouTube"
+    }
+  },
+  "list": {
+    "metaTitle": "Tous les guides MY HERO ULTRA RUMBLE Mobile - Débutant, Tier List et Téléchargement",
+    "metaDescription": "Parcourez tous les guides de MY HERO ULTRA RUMBLE Mobile : soluces pour débutants, tier lists, compositions d'équipe, téléchargements et correctifs.",
+    "breadcrumb": "Tous les guides MY HERO ULTRA RUMBLE Mobile",
+    "title": "Tous les guides MY HERO ULTRA RUMBLE Mobile",
+    "lead": "Trouvez des soluces pour débutants, des classements de personnages, des étapes de téléchargement et de l'aide en un seul endroit.",
+    "intro": "Les guides sont basés sur les informations officielles de MY HERO ULTRA RUMBLE Mobile fournies par Bandai Namco et Byking. Les détails du jeu sont susceptibles d'être modifiés après les mises à jour.",
+    "quickAnswer": "Choisissez une catégorie ci-dessous pour trouver le guide MY HERO ULTRA RUMBLE Mobile dont vous avez besoin.",
+    "sections": [
+      {
+        "id": "availability",
+        "title": "Disponibilité",
+        "body": "Date de sortie, disponibilité régionale, pré-inscriptions et statut actuel de la version mobile.",
+        "notes": [],
+        "pageTitle": "Disponibilité et statut de sortie de MY HERO ULTRA RUMBLE Mobile",
+        "metaTitle": "Date de sortie et disponibilité de MY HERO ULTRA RUMBLE Mobile",
+        "metaDescription": "Découvrez quand MY HERO ULTRA RUMBLE Mobile est sorti, les régions prises en charge et le statut officiel pour les joueurs iOS et Android."
+      },
+      {
+        "id": "download",
+        "title": "Téléchargement",
+        "body": "Étapes de téléchargement officielles pour Android et iOS, conseils sur les fichiers APK et astuces d'installation sécurisée.",
+        "notes": [],
+        "pageTitle": "Guide de téléchargement de MY HERO ULTRA RUMBLE Mobile",
+        "metaTitle": "Télécharger MY HERO ULTRA RUMBLE Mobile pour Android et iOS",
+        "metaDescription": "Téléchargez MY HERO ULTRA RUMBLE Mobile depuis l'App Store officiel et Google Play, avec les étapes d'installation et le dépannage."
+      },
+      {
+        "id": "platforms",
+        "title": "Plateformes",
+        "body": "Différences entre plateformes : Android, iOS, jeu sur émulateur PC et comparaison de la version mobile avec la sortie sur console.",
+        "notes": [],
+        "pageTitle": "Plateformes de MY HERO ULTRA RUMBLE Mobile expliquées",
+        "metaTitle": "Plateformes de MY HERO ULTRA RUMBLE Mobile : Android, iOS et PC",
+        "metaDescription": "Comparez MY HERO ULTRA RUMBLE Mobile sur Android et iOS, le jeu sur émulateur sur PC, et son lien avec la version console."
+      },
+      {
+        "id": "launch",
+        "title": "Lancement",
+        "body": "Bandes-annonces de lancement, premières images de gameplay et annonces de la version mobile lors de sa sortie.",
+        "notes": [],
+        "pageTitle": "Lancement et bandes-annonces de MY HERO ULTRA RUMBLE Mobile",
+        "metaTitle": "Gameplay et bandes-annonces officielles de MY HERO ULTRA RUMBLE Mobile",
+        "metaDescription": "Regardez le gameplay et les bandes-annonces officielles de MY HERO ULTRA RUMBLE Mobile, et découvrez les personnages et modes révélés au lancement."
+      },
+      {
+        "id": "guide",
+        "title": "Guide",
+        "body": "Guides pour débutants, classement des personnages, meilleures compositions d'équipe et stratégie de base pour le battle royale.",
+        "notes": [],
+        "pageTitle": "Guides de MY HERO ULTRA RUMBLE Mobile",
+        "metaTitle": "Guides de MY HERO ULTRA RUMBLE Mobile : Débutant, Classement et Équipes",
+        "metaDescription": "Guides de MY HERO ULTRA RUMBLE Mobile couvrant les bases pour débutants, le classement des personnages, les meilleures compositions et la stratégie de match."
+      },
+      {
+        "id": "support",
+        "title": "Support",
+        "body": "Corrections pour les plantages, les problèmes de chargement et de connexion, ainsi que les exigences de l'appareil et l'aide à l'abonnement.",
+        "notes": [],
+        "pageTitle": "Support et dépannage de MY HERO ULTRA RUMBLE Mobile",
+        "metaTitle": "MY HERO ULTRA RUMBLE Mobile ne fonctionne pas ? Corrections et exigences",
+        "metaDescription": "Résolvez les plantages, les problèmes de chargement et de connexion de MY HERO ULTRA RUMBLE Mobile, vérifiez les exigences de l'appareil et gérez votre abonnement."
+      },
+      {
+        "id": "updates",
+        "title": "Mises à jour",
+        "body": "Notes de mise à jour, calendriers des saisons, fenêtres de maintenance et événements en jeu.",
+        "notes": [],
+        "pageTitle": "Mises à jour et événements de MY HERO ULTRA RUMBLE Mobile",
+        "metaTitle": "Dernières mises à jour et événements de MY HERO ULTRA RUMBLE Mobile",
+        "metaDescription": "Suivez les notes de mise à jour, les calendriers des saisons, les fenêtres de maintenance et les événements à durée limitée de MY HERO ULTRA RUMBLE Mobile."
+      },
+      {
+        "id": "community",
+        "title": "Communauté",
+        "body": "Discord officiel, Reddit, YouTube et canaux d'actualités pour les joueurs de MY HERO ULTRA RUMBLE Mobile.",
+        "notes": [],
+        "pageTitle": "Liens de la communauté MY HERO ULTRA RUMBLE Mobile",
+        "metaTitle": "Discord, Reddit et actualités de MY HERO ULTRA RUMBLE Mobile",
+        "metaDescription": "Trouvez le serveur Discord officiel de MY HERO ULTRA RUMBLE Mobile, la communauté Reddit, la chaîne YouTube et l'endroit où lire les dernières actualités."
+      }
+    ]
+  },
+  "language": {
+    "label": "Langue",
+    "names": {
+      "en": "English",
+      "es": "Español",
+      "fr": "Français",
+      "ja": "日本语"
+    },
+    "homeLabels": {
+      "en": "English — Home",
+      "es": "Español — Inicio",
+      "fr": "Français — Accueil",
+      "ja": "日本语 — ホーム"
+    },
+    "notice": ""
+  },
+  "ui": {
+    "lightMode": "Mode clair",
+    "darkMode": "Mode sombre",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "latestTitle": "Derniers guides",
+    "latestLead": "Chaque guide du wiki, prêt à être prévisualisé et ouvert",
+    "readMore": "Lire la suite →",
+    "footerTagline": "Guides, astuces et notes indépendants pour {game}.",
+    "footerCommunity": "Communauté",
+    "footerLegal": "Site",
+    "ctaTitle": "Prêt pour votre prochaine partie ?",
+    "ctaLead": "Consultez les canaux officiels pour les actualités, puis choisissez un guide et replongez-vous dans l'action.",
+    "ctaForums": "Site officiel",
+    "listBadge": "Guides de jeu",
+    "aboutSection": "Ce que vous trouverez ici",
+    "whyTitle": "Comment ces guides vous aident",
+    "whyOneTitle": "Commencez par les bases",
+    "whyOneBody": "Chaque guide commence par ce que vous devez savoir avant de jouer.",
+    "whyTwoTitle": "Suivez des étapes claires",
+    "whyTwoBody": "Les instructions sont divisées en étapes courtes et listes de contrôle exploitables.",
+    "whyThreeTitle": "Vérifiez ce qui a changé",
+    "whyThreeBody": "Les détails du jeu peuvent changer, nous vous indiquons donc où ils peuvent être confirmés.",
+    "featured": "Guides en vedette",
+    "allInSection": "Tous les guides",
+    "wikiNavigation": "Navigation du wiki",
+    "overview": "Aperçu",
+    "activeCodes": "Codes actifs",
+    "viewAllCodes": "Voir tous les codes",
+    "lastUpdated": "Dernière mise à jour :",
+    "trendingEyebrow": "Pages populaires",
+    "trendingTitle": "Tendances actuelles",
+    "readFullGuide": "Lire le guide complet",
+    "searchShort": "Rechercher des guides…"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "locale": "en",
+  "domain": null,
+  "approved_article_count": 32,
+  "articles": [
+    {
+      "article_id": "article-01",
+      "slug": "my-hero-ultra-rumble-mobile-release-date",
+      "href": "/guides/my-hero-ultra-rumble-mobile-release-date/",
+      "title": "MY HERO ULTRA RUMBLE Mobile release date: Current Availability and Status",
+      "sha256": "64521e2f0976368b3059b9e0818479a6808f490be5c2740554e8c17b7eb0996a"
+    },
+    {
+      "article_id": "article-02",
+      "slug": "my-hero-ultra-rumble-mobile-coming-to-mobile",
+      "href": "/guides/my-hero-ultra-rumble-mobile-coming-to-mobile/",
+      "title": "MY HERO ULTRA RUMBLE Mobile coming to mobile: Availability and Features Guide",
+      "sha256": "589aa09b277e1a5f3e860d66ff02267131fbfa77d293fb1967b058cc4b1bcc78"
+    },
+    {
+      "article_id": "article-03",
+      "slug": "my-hero-ultra-rumble-mobile-pre-register",
+      "href": "/guides/my-hero-ultra-rumble-mobile-pre-register/",
+      "title": "MY HERO ULTRA RUMBLE Mobile pre register: Official Status and Rewards Guide",
+      "sha256": "01a2f4f80789acc998ad033e7747374c9f7835e6a49ca4c003fe5a85f6452098"
+    },
+    {
+      "article_id": "article-04",
+      "slug": "my-hero-ultra-rumble-mobile-soft-launch",
+      "href": "/guides/my-hero-ultra-rumble-mobile-soft-launch/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Soft Launch: Regional Access Guide",
+      "sha256": "71fb05a63e56a47c23f16cfb2abda4e389c33cd9c9dfbe061cf1b3f79464bb05"
+    },
+    {
+      "article_id": "article-05",
+      "slug": "my-hero-ultra-rumble-mobile-download",
+      "href": "/guides/my-hero-ultra-rumble-mobile-download/",
+      "title": "MY HERO ULTRA RUMBLE Mobile download: Essential Setup and Game Overview",
+      "sha256": "f4c4069b316f23e47b8de41fbd616722df25a82395661de2aa1e37e81ccb7a16"
+    },
+    {
+      "article_id": "article-06",
+      "slug": "my-hero-ultra-rumble-mobile-apk",
+      "href": "/guides/my-hero-ultra-rumble-mobile-apk/",
+      "title": "MY HERO ULTRA RUMBLE Mobile apk: Requirements and Download Guide",
+      "sha256": "470f60e8b5063e8a67de3c9292922bacdaa5b419877021f75e29fefc01689924"
+    },
+    {
+      "article_id": "article-07",
+      "slug": "my-hero-ultra-rumble-mobile-android-download",
+      "href": "/guides/my-hero-ultra-rumble-mobile-android-download/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Android download: Requirements and Steps",
+      "sha256": "0e6d9dfc792aa58a9a4c06b47c29f15cc5a4425a7744d2d5fd8d8bf114d31e81"
+    },
+    {
+      "article_id": "article-08",
+      "slug": "my-hero-ultra-rumble-mobile-ios-download",
+      "href": "/guides/my-hero-ultra-rumble-mobile-ios-download/",
+      "title": "MY HERO ULTRA RUMBLE Mobile iOS download: Official App Store Guide and Requirements",
+      "sha256": "16326207491fae71a45894b1d32fb4341165eec37e55dcbd7483a456af4f3e61"
+    },
+    {
+      "article_id": "article-09",
+      "slug": "my-hero-ultra-rumble-mobile-android",
+      "href": "/guides/my-hero-ultra-rumble-mobile-android/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Android: Game Overview and Features",
+      "sha256": "d9d9f4abb4bec3d5642abd34856353aceac15dc2bd2fb3ab52306b20f3122163"
+    },
+    {
+      "article_id": "article-10",
+      "slug": "my-hero-ultra-rumble-mobile-ios",
+      "href": "/guides/my-hero-ultra-rumble-mobile-ios/",
+      "title": "MY HERO ULTRA RUMBLE Mobile iOS: Availability and Details",
+      "sha256": "966ccfdfdb66f22387b0f90dd1fa87597b8593c78d8dcfa72a71a708dfbf4f14"
+    },
+    {
+      "article_id": "article-11",
+      "slug": "my-hero-ultra-rumble-mobile-emulator",
+      "href": "/guides/my-hero-ultra-rumble-mobile-emulator/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Emulator: PC Setup & Performance Guide",
+      "sha256": "c52be24a7c9bed74ca683da05a0243e82f538b0efd8bce3f070f46f590607e9f"
+    },
+    {
+      "article_id": "article-12",
+      "slug": "my-hero-ultra-rumble-mobile-vs-pc",
+      "href": "/guides/my-hero-ultra-rumble-mobile-vs-pc/",
+      "title": "MY HERO ULTRA RUMBLE Mobile vs PC: Platform Compariison & Play Guide",
+      "sha256": "42e5ee985ac19335788f8dfcfd6d08c677a17b3b11bbe5595eec32d24f413e0f"
+    },
+    {
+      "article_id": "article-13",
+      "slug": "my-hero-ultra-rumble-mobile-gameplay",
+      "href": "/guides/my-hero-ultra-rumble-mobile-gameplay/",
+      "title": "MY HERO ULTRA RUMBLE Mobile gameplay: Ultimate Smartphone Battle Royale Guide",
+      "sha256": "865441f05ceeae222276760649e0a2c5a6c5e7fbe56c31608c9958cc8ee231fb"
+    },
+    {
+      "article_id": "article-14",
+      "slug": "my-hero-ultra-rumble-mobile-teaser-trailer",
+      "href": "/guides/my-hero-ultra-rumble-mobile-teaser-trailer/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Teaser Trailer: Game Launch Details",
+      "sha256": "55a78944ffe71a757e02c6d891e058cefbb19f868fc4dfa12823823a966471f7"
+    },
+    {
+      "article_id": "article-15",
+      "slug": "my-hero-ultra-rumble-mobile-official-trailer",
+      "href": "/guides/my-hero-ultra-rumble-mobile-official-trailer/",
+      "title": "MY HERO ULTRA RUMBLE Mobile official trailer: What to Know",
+      "sha256": "23844a8ccf4271c6fd332e4fd83dcdf7401739b5d5c12e5fdf1f64e3e11d0bed"
+    },
+    {
+      "article_id": "article-16",
+      "slug": "my-hero-ultra-rumble-mobile-second-trailer",
+      "href": "/guides/my-hero-ultra-rumble-mobile-second-trailer/",
+      "title": "MY HERO ULTRA RUMBLE Mobile second trailer: Official Video Release Overview",
+      "sha256": "df0da073fa58f9b9398e7967fc5206f37e608ea706048d3ce2eac2c014d22dae"
+    },
+    {
+      "article_id": "article-17",
+      "slug": "my-hero-ultra-rumble-mobile-guide",
+      "href": "/guides/my-hero-ultra-rumble-mobile-guide/",
+      "title": "MY HERO ULTRA RUMBLE Mobile guide: Essential Strategy and Basics",
+      "sha256": "c124599c00d04d7ca72028fb8c87fad152f039ae933e710ac4931da8eec8b0f9"
+    },
+    {
+      "article_id": "article-18",
+      "slug": "my-hero-ultra-rumble-mobile-best-character",
+      "href": "/guides/my-hero-ultra-rumble-mobile-best-character/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Best Character: Tier List and Top Picks",
+      "sha256": "09b5d5fb04453923f6ee6ffa32caa1618a1a5bb562a4ab6f910c9b28fcdcfb7e"
+    },
+    {
+      "article_id": "article-19",
+      "slug": "my-hero-ultra-rumble-mobile-tier-list",
+      "href": "/guides/my-hero-ultra-rumble-mobile-tier-list/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Tier List: Best Fighters Ranked",
+      "sha256": "6b25b9ceab59dee0c656f3a00e59d16007abd2090eb45f7024ecc099a1d16ebc"
+    },
+    {
+      "article_id": "article-20",
+      "slug": "my-hero-ultra-rumble-mobile-best-team",
+      "href": "/guides/my-hero-ultra-rumble-mobile-best-team/",
+      "title": "MY HERO ULTRA RUMBLE Mobile best team: Character Tier List and Roster Guide",
+      "sha256": "767e8ce618b2c99043f483edf274d4ad5ea5b4daa078fd0467f653ace8d82f5a"
+    },
+    {
+      "article_id": "article-21",
+      "slug": "my-hero-ultra-rumble-mobile-keeps-crashing",
+      "href": "/guides/my-hero-ultra-rumble-mobile-keeps-crashing/",
+      "title": "MY HERO ULTRA RUMBLE Mobile keeps crashing: Troubleshooting Guide and Fixes",
+      "sha256": "8d9fe44e055c2220d8aa0ffb779e8b03384305b7bb0367eb1932604746d55c75"
+    },
+    {
+      "article_id": "article-22",
+      "slug": "my-hero-ultra-rumble-mobile-not-loading",
+      "href": "/guides/my-hero-ultra-rumble-mobile-not-loading/",
+      "title": "MY HERO ULTRA RUMBLE Mobile not loading: Fixes and Connection Steps",
+      "sha256": "8955732657ca8f123e7baafbabf8374f5d4ddcd80cd942d2048ac90c89bd756c"
+    },
+    {
+      "article_id": "article-23",
+      "slug": "my-hero-ultra-rumble-mobile-not-working",
+      "href": "/guides/my-hero-ultra-rumble-mobile-not-working/",
+      "title": "MY HERO ULTRA RUMBLE Mobile not working: Troubleshooting Connection and Game Errors",
+      "sha256": "d0e5dd504bc9a2675b10cabce67ad7c899b75b9da35a51e5c54f0a385f4a0b76"
+    },
+    {
+      "article_id": "article-24",
+      "slug": "my-hero-ultra-rumble-mobile-requirements",
+      "href": "/guides/my-hero-ultra-rumble-mobile-requirements/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Requirements: System and Hardware Guide",
+      "sha256": "a138104f5b04bf08fd09103d72945a2054cbec295fdccfef5a145a053748e844"
+    },
+    {
+      "article_id": "article-25",
+      "slug": "my-hero-ultra-rumble-mobile-latest-update",
+      "href": "/guides/my-hero-ultra-rumble-mobile-latest-update/",
+      "title": "MY HERO ULTRA RUMBLE Mobile latest update: What's New and Patch Breakdown",
+      "sha256": "801fbd961f20337b65dd04b106c4a61fc4a254d57450326d6b3bb4df66458ef1"
+    },
+    {
+      "article_id": "article-26",
+      "slug": "my-hero-ultra-rumble-mobile-next-update",
+      "href": "/guides/my-hero-ultra-rumble-mobile-next-update/",
+      "title": "MY HERO ULTRA RUMBLE Mobile Next Update: Release Window and Season 20 Roadmap",
+      "sha256": "ef10d02cc0dcb6cc478490bd3bccf90b3af113abe5809a12a69c41ac068c6f60"
+    },
+    {
+      "article_id": "article-27",
+      "slug": "my-hero-ultra-rumble-mobile-maintenance",
+      "href": "/guides/my-hero-ultra-rumble-mobile-maintenance/",
+      "title": "MY HERO ULTRA RUMBLE Mobile maintenance: Server Status and Schedule",
+      "sha256": "71df03a4c4671d01d0fc536ca11a5d7564dc5fac0b9bdd49f73caec55340f4d5"
+    },
+    {
+      "article_id": "article-28",
+      "slug": "my-hero-ultra-rumble-mobile-events",
+      "href": "/guides/my-hero-ultra-rumble-mobile-events/",
+      "title": "MY HERO ULTRA RUMBLE Mobile events: Season 1 Launch and Live Schedules",
+      "sha256": "5ae856783059cfd8feb47a630bbeb2344e7ca5d11ed3cb7e9dd69a45c328c939"
+    },
+    {
+      "article_id": "article-29",
+      "slug": "my-hero-ultra-rumble-mobile-discord",
+      "href": "/guides/my-hero-ultra-rumble-mobile-discord/",
+      "title": "MY HERO ULTRA RUMBLE Mobile discord: Official Community Hub & Links",
+      "sha256": "a23a458fc7d7c247601b270b22d3330ec9932d0b3a72b95fad841d181547d3d4"
+    },
+    {
+      "article_id": "article-30",
+      "slug": "my-hero-ultra-rumble-mobile-news",
+      "href": "/guides/my-hero-ultra-rumble-mobile-news/",
+      "title": "MY HERO ULTRA RUMBLE Mobile News: Launch Details and Season 1 Features",
+      "sha256": "b8614e5253e2725b9f037edf0e7c02aed6eaf4ee4ef96cd4af772b78dd7b0a68"
+    },
+    {
+      "article_id": "article-31",
+      "slug": "my-hero-ultra-rumble-mobile-youtube",
+      "href": "/guides/my-hero-ultra-rumble-mobile-youtube/",
+      "title": "MY HERO ULTRA RUMBLE Mobile YouTube: Video Content & Community Guide",
+      "sha256": "a6e062f507a69f87585cb01d9f691fd52186e4582d28973a24423ba23c11c0a2"
+    },
+    {
+      "article_id": "article-32",
+      "slug": "my-hero-ultra-rumble-mobile-reddit",
+      "href": "/guides/my-hero-ultra-rumble-mobile-reddit/",
+      "title": "MY HERO ULTRA RUMBLE Mobile reddit: Community Discussions and Official Facts",
+      "sha256": "ba5cf757e9bb4e0e1a5b69a2c8d72e1025aacfb12636fccaa4e99b8d3567d348"
+    }
+  ]
+}

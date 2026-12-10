@@ -1,0 +1,82 @@
+[
+  {
+    "file": "/images/hero.webp",
+    "source_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "sha256": "c3cbe7e80d65079d1f0d8c966b9b3aa08404b7410e9be9b25bb3e91814460de8",
+    "size": 364732,
+    "publisher": "Bandai Namco Entertainment",
+    "listing_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "scope": "home hero key art",
+    "retrieved_at": "2026-12-01"
+  },
+  {
+    "file": "/images/video-cover.webp",
+    "source_url": "https://i.ytimg.com/vi/uiFesJDEC9k/hqdefault.jpg",
+    "sha256": "43202d84c7499647f1736c2831848343c364c1fbbe4e257f59da209d152aa080",
+    "size": 157844,
+    "publisher": "[Global] Bandai Namco Entertainment - Mobile Games",
+    "listing_url": "https://www.youtube.com/watch?v=uiFesJDEC9k",
+    "scope": "home video cover (YouTube thumbnail)",
+    "retrieved_at": "2026-12-01"
+  },
+  {
+    "file": "/favicon.ico",
+    "source_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "sha256": "f2b47242174e80482d7156a73f7afb9e63ab5cc04f0513f91c87c26f39ab9c39",
+    "size": 1540,
+    "publisher": "Bandai Namco Entertainment",
+    "listing_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "scope": "site favicon",
+    "retrieved_at": "2026-12-01"
+  },
+  {
+    "file": "/favicon-16x16.png",
+    "source_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "sha256": "a0b2849011d1c49655933eb046bb50479c5cd1e602526eec38f2ef0c428c97eb",
+    "size": 571,
+    "publisher": "Bandai Namco Entertainment",
+    "listing_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "scope": "site favicon",
+    "retrieved_at": "2026-12-01"
+  },
+  {
+    "file": "/favicon-32x32.png",
+    "source_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "sha256": "f3bece9428163f34652a37282ea1926bd00958b0da66825f9f45a57cd19e6c4a",
+    "size": 1518,
+    "publisher": "Bandai Namco Entertainment",
+    "listing_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "scope": "site favicon",
+    "retrieved_at": "2026-12-01"
+  },
+  {
+    "file": "/apple-touch-icon.png",
+    "source_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "sha256": "220c6fa0919e76d6300360404dbb336e4aae4c256a4f35060eef4ba123332a42",
+    "size": 26398,
+    "publisher": "Bandai Namco Entertainment",
+    "listing_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "scope": "site apple touch icon",
+    "retrieved_at": "2026-12-01"
+  },
+  {
+    "file": "/android-chrome-192x192.png",
+    "source_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "sha256": "0d05c4e8da5fd1f903c0819d4635c4b880b1c6aed0076111837ea509ca176e59",
+    "size": 29527,
+    "publisher": "Bandai Namco Entertainment",
+    "listing_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "scope": "site android chrome icon",
+    "retrieved_at": "2026-12-01"
+  },
+  {
+    "file": "/android-chrome-512x512.png",
+    "source_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "sha256": "a928433c3de3f9879a8f32fb0ba7be0e2b2a09354a56f957d5c5431572214d33",
+    "size": 150396,
+    "publisher": "Bandai Namco Entertainment",
+    "listing_url": "https://mhaur.bn-ent.net/mobile/en/",
+    "scope": "site android chrome icon",
+    "retrieved_at": "2026-12-01"
+  }
+]

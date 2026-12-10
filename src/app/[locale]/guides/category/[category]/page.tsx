@@ -1,0 +1,26 @@
+export const dynamicParams = false;
+import { notFound } from "next/navigation"; // 不存在的分类返回真实 404。
+import { hasLocale } from "next-intl"; // 检查语言参数。
+import { setRequestLocale, getMessages } from "next-intl/server"; // 读取分类说明文案。
+import { routing, localePath } from "@/i18n/routing"; // 复用实际语言清单与前缀规则。
+import { getAllContent, headingId } from "@/lib/content"; // 分类成员来自每篇 MDX 的 category 元数据。
+import { pageMetadata, alternatesFor, siteUrl } from "@/lib/seo"; // 生成分类页独立规范网址与语言互链。
+import { AdBreak } from "@/components/ad-break"; // 版块之间的广告。
+import { BookOpen, Star } from "lucide-react"; // 分类页区块标题图标。
+import { GuideCard, GuideListShell, type GuideEntry } from "@/components/guide-list"; // 列表页与分类页共用的外壳和卡片。
+import { site } from "@/lib/site-config"; // 使用统一的站点品牌。
+import type { Messages, Topic } from "@/types/messages"; // 推导文案类型。
+type PageProps = { params: Promise<{ locale: string; category: string }> }; // Next 15 的路由参数需要异步读取。
+async function loadCategory(locale: string, category: string) { const m = await getMessages() as unknown as Messages; const section = m.list.sections.find((item: { id: string }) => item.id === category); const rank = (slug: string) => { const i = m.home.topics.findIndex((topic: Topic) => topic.href === "/guides/" + slug + "/"); return i < 0 ? m.home.topics.length : i; }; const articles = (await getAllContent("guides", locale as (typeof routing.locales)[number])).filter(article => headingId(article.metadata.category) === category).sort((a, b) => rank(a.slug) - rank(b.slug)); return section && articles.length ? { m, section, articles } : null; } // 分类必须同时有说明文案和至少一篇本语言文章。
+async function categoryLocales(category: string) { const found = []; for (const locale of routing.locales) if ((await getAllContent("guides", locale)).some((article: { metadata: { category: string } }) => headingId(article.metadata.category) === category)) found.push(locale); return found; } // 只为真有该分类文章的语言互链。
+export async function generateStaticParams() { const params: { locale: string; category: string }[] = []; for (const locale of routing.locales) { const articles = await getAllContent("guides", locale); for (const category of new Set(articles.map((article: { metadata: { category: string } }) => headingId(article.metadata.category)))) params.push({ locale, category }); } return params; } // 每种语言只为文章实际使用的分类生成页面。
+export async function generateMetadata({ params }: PageProps) { const { locale, category } = await params; if (!hasLocale(routing.locales, locale)) return {}; const found = await loadCategory(locale, category); const path = "/guides/category/" + category + "/"; return found ? pageMetadata(found.section.metaTitle, found.section.metaDescription, localePath(locale, path), undefined, alternatesFor(path, await categoryLocales(category))) : { title: "Page not found | " + site.brand, robots: { index: false, follow: false } }; }
+// 抽出一个 JSON-LD 输出组件，避免重复拼手写脚本标签。
+function JsonLd({ data }: { data: unknown }) { return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />; }
+export default async function CategoryPage({ params }: PageProps) { const { locale, category } = await params; if (!hasLocale(routing.locales, locale)) notFound(); setRequestLocale(locale); const found = await loadCategory(locale, category); if (!found) notFound(); const { m, section, articles } = found;
+  const categoryPath = localePath(locale, "/guides/category/" + category + "/");
+  // 只有配置了正式域名时才输出绝对网址，否则跳过结构化数据。
+  const breadcrumbLd = siteUrl ? { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [ { "@type": "ListItem", position: 1, name: m.shared.home, item: siteUrl + localePath(locale, "/") }, { "@type": "ListItem", position: 2, name: m.shared.guides, item: siteUrl + localePath(locale, "/guides/") }, { "@type": "ListItem", position: 3, name: section.title, item: siteUrl + categoryPath } ] } : null;
+  const itemListLd = siteUrl ? { "@context": "https://schema.org", "@type": "ItemList", name: section.pageTitle, itemListElement: articles.map((article, index) => ({ "@type": "ListItem", position: index + 1, url: siteUrl + localePath(locale, "/guides/" + article.slug + "/"), name: article.metadata.title })) } : null;
+  const entries: GuideEntry[] = articles.map(article => ({ href: localePath(locale, "/guides/" + article.slug + "/"), title: article.metadata.title, description: article.metadata.description, tag: section.title, date: article.metadata.date }));
+  return <>{breadcrumbLd && <JsonLd data={breadcrumbLd} />}{itemListLd && <JsonLd data={itemListLd} />}<GuideListShell m={m} badge={section.title} title={section.pageTitle} lead={section.body} about={section.body}><section className="list-sec list-sec-lg"><h2 className="list-h2"><Star size={32} fill="#fbbf24" color="#fbbf24" aria-hidden="true" />{m.ui.featured}</h2><div className="guide-grid-lg">{entries.slice(0, 2).map(entry => <GuideCard entry={entry} large brand={m.shared.brand} key={entry.href} />)}</div></section><AdBreak />{entries.length > 2 && <section className="list-sec list-sec-lg"><h2 className="list-h2"><BookOpen size={32} aria-hidden="true" />{m.ui.allInSection}</h2><div className="guide-grid">{entries.slice(2).map(entry => <GuideCard entry={entry} brand={m.shared.brand} key={entry.href} />)}</div></section>}</GuideListShell></>; } // 前两篇作为精选，其余进入全部文章网格。

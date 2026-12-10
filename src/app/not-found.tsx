@@ -1,0 +1,2 @@
+import en from "@/locales/en.json"; // 顶层错误页直接读取英文共享文案。
+export default function NotFound() { return <html lang="en"><body style={{ background: "hsl(var(--background))", color: "hsl(var(--foreground))", padding: 40, fontFamily: "ui-sans-serif, system-ui, sans-serif" }}><h1>{en.shared.notFoundTitle}</h1><p>{en.shared.notFoundBody}</p><a href="/guides/" style={{ color: "hsl(var(--nav-theme-light))" }}>{en.shared.notFoundLink}</a></body></html>; } // 顶层未识别请求使用独立文档并提供实际返回入口；配色引用 globals.css 的主题变量，换主题只改 :root。

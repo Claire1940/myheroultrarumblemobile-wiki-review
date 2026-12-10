@@ -1,0 +1,15 @@
+// Cloudflare Workers 部署配置：由 GitHub Actions 的 deploy-workers.yml 构建并发布。
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "myheroultrarumblemobile-wiki",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  // OpenNext 产出的静态资源（含预渲染页面）。
+  "assets": { "binding": "ASSETS", "directory": ".open-next/assets" },
+  // OpenNext 用于内部回调自身的服务绑定，必须指向本 Worker。
+  "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "myheroultrarumblemobile-wiki" }],
+  // 只接管 www；裸域名由 Cloudflare 重定向规则 301 到 www。
+  "routes": [{ "pattern": "www.myheroultrarumblemobile.wiki/*", "zone_name": "myheroultrarumblemobile.wiki" }],
+  "observability": { "enabled": true }
+}

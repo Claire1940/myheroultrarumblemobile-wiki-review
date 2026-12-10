@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<title>Advertisement</title>
+<style>html,body{margin:0;padding:0;overflow:hidden;background:transparent}</style>
+</head>
+<body>
+<script>
+// 160x600 横幅专用页面：每个广告位一个独立窗口，atOptions 只在本窗口生效，互不串号。
+// 密钥由页面通过地址参数传入（来自各站构建时的环境变量），模板不写死任何密钥。
+(function () {
+  if (window.parent === window) return; // 直接打开本页时不加载第三方脚本。
+  var key = new URLSearchParams(location.search).get("key") || "";
+  if (!/^[a-f0-9]{32}$/.test(key)) return; // 密钥为空或格式不对时什么都不加载。
+  window.atOptions = { key: key, format: "iframe", height: 600, width: 160, params: {} };
+  // 必须是解析期插入的同步脚本：投放脚本会用 document.write 写入广告。
+  document.write('<script src="https://bicea.org/22/' + key + '"><\/script>');
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+import type { MDXComponents } from "mdx/types"; // 使用原生 MDX 组件映射类型。
+import { headingId } from "@/lib/content"; // 复用目录标题锚点生成规则。
+import { isValidElement, type ReactNode } from "react"; // 取标题的纯文字。
+import { Compass, Info, ListChecks, Map as MapIcon, Package, Shield, Swords, Trophy } from "lucide-react"; // 文章二级标题前的图标。
+import * as ui from "@/components/mdx-ui"; // 文章可直接使用的组件：Callout、Steps、FAQ、CardGrid、Checklist、YouTubeEmbed 等。
+const CALLOUT = [["warning", /^(warning|caution|important|advertencia|importante|attention|avertissement|警告|注意)\s*[:：]/iu], ["tip", /^(tip|pro tip|consejo|astuce|conseil|ヒント|ポイント|コツ)\s*[:：]/iu], ["note", /^(note|nota|remarque|メモ|補足)\s*[:：]/iu]] as const; // 引用块开头的关键词决定提示框类型（四种语言）。
+const textOf = (node: ReactNode): string => typeof node === "string" || typeof node === "number" ? String(node) : Array.isArray(node) ? node.map(textOf).join("") : isValidElement(node) ? textOf((node.props as { children?: ReactNode }).children) : ""; // 标题里有斜体/链接等元素时，String(children) 会变成 "[object Object]"，导致锚点与目录不一致。
+const h2Icons = [MapIcon, ListChecks, Swords, Package, Shield, Compass, Trophy, Info]; // 按标题文字固定选取，同一标题图标不变。
+const h2Icon = (text: string) => h2Icons[[...text].reduce((sum, char) => sum + char.charCodeAt(0), 0) % h2Icons.length];
+// H3 锚点加 h3- 前缀：FAQ 问题常与 H2 同句，同 id 会让目录跳转目标重复（2026-11-03 Gundam Assemble Part 7 卡点，PR #3）。
+export function useMDXComponents(components: MDXComponents): MDXComponents { return { h2: ({ children, ...props }) => { const text = textOf(children); const Icon = h2Icon(text); return <div className="h2-row"><Icon aria-hidden="true" /><h2 id={headingId(text)} {...props}>{children}</h2></div>; }, h3: ({ children, ...props }) => <h3 id={"h3-" + headingId(textOf(children))} {...props}>{children}</h3>, table: ({ children, ...props }) => <div className="tbl-wrap"><table {...props}>{children}</table></div>, img: (props) => <img {...props} className="zoom" loading="lazy" />, blockquote: ({ children }) => { const text = textOf(children).trim(); const kind = CALLOUT.find(([, re]) => re.test(text))?.[0] ?? "quote"; return <aside className={"callout callout-" + kind}>{children}</aside>; }, ol: ({ children, ...props }) => <ol className="steps" {...props}>{children}</ol>, ...ui, ...components }; } // 标题、横向表格和可放大图片沿用真实参考页面的结构。
